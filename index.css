@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Jetons de design : papier ancien et encre (thème clair) */
+:root {
+  --bg: #F6F0E6; --card: #FFFDF9; --border: #E6DCCB;
+  --primary: #7A1F2B; --primary-soft: #F3E2E4; --on-primary: #FFFDF9;
+  --brick: #B23A3A; --ochre: #8F6B3C; --sage: #4E6B4A; --sage-soft: #E9F0E6;
+  --text: #2B211E; --muted: #6E6058; --shadow: rgba(122, 31, 43, .45);
+}
+/* Thème sombre : bruns chauds, aucun gris froid */
+.dark {
+  --bg: #1F1715; --card: #2A201D; --border: #43342F;
+  --primary: #D77A86; --primary-soft: #3A2427; --on-primary: #2B211E;
+  --brick: #E07A6E; --ochre: #C9A06A; --sage: #9BBE95; --sage-soft: #26301F;
+  --text: #F2E8DC; --muted: #B5A599; --shadow: rgba(0, 0, 0, .55);
+}
+
+html, body, #root { min-height: 100%; }
+body {
+  background-color: var(--bg); color: var(--text);
+  font-family: 'Inter Tight Variable', system-ui, sans-serif;
+  /* Grain de papier très léger (SVG en data-URI, opacité 3,5 %) */
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2'/></filter><rect width='160' height='160' filter='url(%23n)' opacity='.035'/></svg>");
+}
+h1, h2, h3 { font-family: 'Fraunces Variable', Georgia, serif; letter-spacing: -0.015em; font-weight: 550; }
+code, .mono { font-family: 'JetBrains Mono Variable', ui-monospace, monospace; }
+:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+.rule::after { content: ''; display: block; width: 46px; height: 2px; background: var(--primary); margin-top: 10px; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }

@@ -1,0 +1,11 @@
+{
+  "name": "DiagPro - Maintenance biomédicale",
+  "short_name": "DiagPro",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F6F0E6",
+  "theme_color": "#7A1F2B",
+  "lang": "fr",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
